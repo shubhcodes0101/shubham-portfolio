@@ -1,10 +1,9 @@
-
 import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://shubhamreddy.in",
+      url: "https://www.shubhamreddy.in/",
       lastModified: new Date(),
       changeFrequency: "monthly",
       priority: 1,

@@ -37,7 +37,7 @@ const monoFont = JetBrains_Mono({
 
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://shubhamreddy.in"),
+  metadataBase: new URL("https://www.shubhamreddy.in"),
 
   title: {
     default: "Shubham Reddy | Web Developer in Surat, India",
@@ -84,7 +84,7 @@ export const metadata: Metadata = {
     title: "Shubham Reddy | Web Developer",
     description:
       "Explore the portfolio, projects and creative work of Shubham Reddy, a web developer based in Surat, India.",
-    url: "https://shubhamreddy.in",
+    url: "https://www.shubhamreddy.in",
     siteName: "Shubham Reddy",
     locale: "en_IN",
     type: "website",
