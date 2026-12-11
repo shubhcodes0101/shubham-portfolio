@@ -263,7 +263,7 @@ async function handleInquirySubmit(event: FormEvent<HTMLFormElement>) {
         </h2>
 
         <p className="mt-6 max-w-2xl text-sm leading-8 text-[#c1b5a6]">
-          Hey reader, I'm Shubham, a BCA student, web developer and tech enthusiast with a curiosity for how things work and a
+          I'm Shubham, an IT student, web developer and tech enthusiast with a curiosity for how things work and a
           passion for creating things that matter.
         </p>
 
@@ -390,7 +390,7 @@ async function handleInquirySubmit(event: FormEvent<HTMLFormElement>) {
             02 / BACKEND & DATABASE — THE ENGINE ROOM
           </p>
           <div className="flex flex-wrap gap-3">
-            {["PHP", "Node.js", "MySQL", "MongoDB"].map((skill) => (
+            {["PHP", "Node.js", "Next.js", "MySQL", "MongoDB"].map((skill) => (
               <span key={skill} className="border border-[#c69a52]/20 px-4 py-2 text-xs text-[#f1e8d9] transition-colors hover:border-[#c69a52] hover:text-[#c69a52]">
                 {skill}
               </span>

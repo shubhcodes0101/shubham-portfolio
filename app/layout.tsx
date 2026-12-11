@@ -28,20 +28,70 @@ const monoFont = JetBrains_Mono({
   subsets: ["latin"],
 });
 
+
+
 export const metadata: Metadata = {
-  title: "Shubham Reddy | Web Developer",
-  description:
-    "I'm Shubham Reddy, a web developer and creative problem solver building modern digital experiences.",
   metadataBase: new URL("https://shubhamreddy.in"),
+
+  title: {
+    default: "Shubham Reddy | Web Developer in Surat, India",
+    template: "%s | Shubham Reddy",
+  },
+
+  description:
+    "I'm Shubham Reddy, a web developer based in Surat, India. I build modern websites, business websites and creative digital experiences for brands and businesses.",
+
+  applicationName: "Shubham Reddy Portfolio",
+
+  keywords: [
+    "Shubham Reddy",
+    "Web Developer",
+    "Web Developer in Surat",
+    "Freelance Web Developer Surat",
+    "Website Development",
+    "Business Website Development",
+    "React Developer",
+    "Next.js Developer",
+  ],
+
+  authors: [{ name: "Shubham Reddy", url: "https://shubhamreddy.in" }],
+  creator: "Shubham Reddy",
+  publisher: "Shubham Reddy",
+
+  alternates: {
+    canonical: "/",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+
   openGraph: {
     title: "Shubham Reddy | Web Developer",
     description:
-      "A developer's story. Explore my projects, journey and creative work.",
+      "Explore the portfolio, projects and creative work of Shubham Reddy, a web developer based in Surat, India.",
     url: "https://shubhamreddy.in",
     siteName: "Shubham Reddy",
+    locale: "en_IN",
     type: "website",
   },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Shubham Reddy | Web Developer",
+    description:
+      "Building modern websites and creative digital experiences.",
+  },
 };
+
 
 export default function RootLayout({
   children,
