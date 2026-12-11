@@ -1,3 +1,9 @@
+import Script from "next/script";
+
+
+
+
+
 import SmoothScroll from "@/components/animations/SmoothScroll";
 
 
@@ -103,8 +109,25 @@ export default function RootLayout({
 <body
   className={`${displayFont.variable} ${bodyFont.variable} ${monoFont.variable}`}
 >
-  <SmoothScroll />
-  {children}
+
+<SmoothScroll />
+
+<Script
+  src="https://www.googletagmanager.com/gtag/js?id=G-CRH26HTM7X"
+  strategy="afterInteractive"
+/>
+
+<Script id="google-analytics" strategy="afterInteractive">
+  {`
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){window.dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-CRH26HTM7X');
+  `}
+</Script>
+
+{children}
+
 </body>
     </html>
   );
